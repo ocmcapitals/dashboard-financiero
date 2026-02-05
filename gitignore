@@ -1,0 +1,22 @@
+# Archivos de datos personales (no queremos subirlos públicamente)
+finanzas.json
+*.xlsx
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
